@@ -18,7 +18,7 @@
     "radius": 10,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38400006:1.964|38700003:1.969|38240003:1.969|38240006:1.969|38800003:1.976",
+    "last_signature": "price|38240006:1.951|38400006:1.964|38360006:1.964|38700003:1.969|38240003:1.969",
     "sort_mode": "price",
     "mode_fouine": false,
     "joined_at": null,
@@ -63,7 +63,7 @@
     "radius": 100,
     "fuel": "GPLc",
     "sort_by": "price",
-    "last_signature": "price|60000010:0.866|60000001:0.907|60000011:0.988|76220009:0.990|92160001:0.999|R:966",
+    "last_signature": "price|60000010:0.866|60000001:0.907|60000011:0.988|76220009:0.990|92160001:0.999|R:969",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -132,7 +132,7 @@
     "radius": 10,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|42390001:1.922|42150001:1.946|42000014:1.946|42100018:1.946|42000015:1.946",
+    "last_signature": "price|42000014:1.919|42000015:1.919|42390001:1.922|42440009:1.933|42100018:1.936",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -203,7 +203,7 @@
     "radius": 20,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38400006:1.964|38700003:1.969|38240003:1.969|38210004:1.969|38240006:1.969",
+    "last_signature": "price|38240006:1.951|38360006:1.964|38400006:1.964|38700003:1.969|38240003:1.969",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -345,7 +345,7 @@
     "radius": 20,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38220002:1.947|38240006:1.951|38220003:1.960|38400006:1.964|38360006:1.964",
+    "last_signature": "price|38220002:1.947|38220003:1.960|38400006:1.964|38700003:1.969|38240003:1.969",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -391,7 +391,7 @@
     "radius": 10,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38400006:1.964|38700003:1.969|38240003:1.969|38240006:1.969|38800003:1.976",
+    "last_signature": "price|38240006:1.951|38400006:1.964|38360006:1.964|38700003:1.969|38240003:1.969",
     "sort_mode": "price",
     "mode_fouine": false,
     "joined_at": "2026-11-03 13:10",
