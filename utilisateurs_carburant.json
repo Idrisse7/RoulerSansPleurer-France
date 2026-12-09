@@ -272,7 +272,7 @@
     "radius": 5,
     "fuel": "SP98",
     "sort_by": "price",
-    "last_signature": "price|75010003:1.968|75013024:1.990|75013025:1.990|75014010:1.990|75014012:1.990|R:5",
+    "last_signature": "price|75010003:1.968|75013025:1.990|75014010:1.990|75014012:1.990|75012020:1.990|R:5",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -318,7 +318,7 @@
     "radius": 20,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38220002:1.947|38240006:1.951|38220003:1.960|38400006:1.964|38360006:1.964",
+    "last_signature": "price|38220002:1.947|38220003:1.960|38400006:1.964|38700003:1.969|38240003:1.969",
     "sort_mode": "price",
     "mode_fouine": false,
     "joined_at": null,
@@ -345,7 +345,7 @@
     "radius": 20,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38220002:1.947|38220003:1.960|38400006:1.964|38700003:1.969|38240003:1.969",
+    "last_signature": "price|38220002:1.947|38240006:1.951|38220003:1.960|38400006:1.964|38360006:1.964",
     "sort_mode": "price",
     "mode_fouine": false
   },
