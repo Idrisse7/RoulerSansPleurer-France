@@ -63,7 +63,7 @@
     "radius": 100,
     "fuel": "GPLc",
     "sort_by": "price",
-    "last_signature": "price|60000010:0.866|60000001:0.907|60000011:0.988|76220009:0.990|91220001:0.997|R:972",
+    "last_signature": "price|60000010:0.866|60000001:0.907|60000011:0.988|76220009:0.990|91220001:0.997|R:971",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -322,7 +322,19 @@
     "sort_mode": "price",
     "mode_fouine": false,
     "joined_at": null,
-    "saved": [],
+    "saved": [
+      {
+        "city": "Grenoble",
+        "lat": 45.1842,
+        "lon": 5.7155,
+        "radius": 20,
+        "fuel": "Gazole",
+        "department": "Isère",
+        "region": "Auvergne-Rhône-Alpes",
+        "id": "1",
+        "last_signature": null
+      }
+    ],
     "role": "user",
     "banned": false,
     "notifications_enabled": false,
