@@ -18,7 +18,7 @@
     "radius": 10,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38240006:1.894|38400006:1.904|38700003:1.908|38240003:1.908|38420003:1.909",
+    "last_signature": "price|38700003:1.894|38240006:1.894|38400006:1.904|38240003:1.908|38420003:1.909",
     "sort_mode": "price",
     "mode_fouine": false,
     "joined_at": null,
@@ -63,7 +63,7 @@
     "radius": 100,
     "fuel": "GPLc",
     "sort_by": "price",
-    "last_signature": "price|60000010:0.866|60000001:0.907|60000011:0.988|76220009:0.990|92160001:0.999|R:967",
+    "last_signature": "price|60000010:0.866|60000001:0.907|60000011:0.988|76220009:0.990|92160001:0.999|R:966",
     "sort_mode": "price",
     "mode_fouine": false
   },
