@@ -320,7 +320,7 @@
     "sort_by": "price",
     "last_signature": "price|38220002:1.814|38120002:1.819|38340012:1.819|38340013:1.819|38220003:1.824",
     "sort_mode": "price",
-    "mode_fouine": false,
+    "mode_fouine": true,
     "joined_at": null,
     "saved": [
       {
