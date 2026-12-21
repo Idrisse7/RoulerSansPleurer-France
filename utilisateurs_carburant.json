@@ -18,7 +18,7 @@
     "radius": 10,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38120002:1.819|38360006:1.841|38700003:1.854|38240006:1.854|38170004:1.872",
+    "last_signature": "price|38120002:1.819|38360006:1.841|38700003:1.854|38240006:1.854|38170004:1.872|R:1",
     "sort_mode": "price",
     "mode_fouine": false,
     "joined_at": null,
