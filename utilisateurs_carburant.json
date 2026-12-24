@@ -18,7 +18,7 @@
     "radius": 10,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38120002:1.808|38120001:1.833|38170004:1.858|38130002:1.865|38700003:1.870|R:1",
+    "last_signature": "price|38360006:1.828|38120002:1.828|38120001:1.833|38170004:1.860|38130002:1.865|R:1",
     "sort_mode": "price",
     "mode_fouine": false,
     "joined_at": null,
@@ -132,7 +132,7 @@
     "radius": 10,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|42000014:1.836|42100018:1.836|42440009:1.836|42000015:1.842|42100020:1.849",
+    "last_signature": "price|42100018:1.838|42440009:1.838|42000015:1.844|42100020:1.849|42700008:1.869",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -155,7 +155,7 @@
     "radius": 10,
     "fuel": "SP95-E10",
     "sort_by": "price",
-    "last_signature": "price|38170004:1.867|38360006:1.875|38240006:1.876|38700003:1.880|38600003:1.890|R:1",
+    "last_signature": "price|38700003:1.880|38170004:1.885|38360006:1.885|38600003:1.890|38120002:1.891|R:1",
     "sort_mode": "price",
     "mode_fouine": false
   },
@@ -203,7 +203,7 @@
     "radius": 20,
     "fuel": "Gazole",
     "sort_by": "price",
-    "last_signature": "price|38340012:1.808|38500007:1.822|38120002:1.828|38500006:1.829|38120001:1.833|R:1",
+    "last_signature": "price|38500007:1.824|38120002:1.828|38360006:1.828|38340012:1.828|38500006:1.829|R:1",
     "sort_mode": "price",
     "mode_fouine": false
   },
