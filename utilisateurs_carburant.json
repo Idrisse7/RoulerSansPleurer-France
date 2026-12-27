@@ -42,9 +42,7 @@
     "quiet_start": "20:00",
     "quiet_end": "07:00",
     "quiet_timezone": "Europe/Paris",
-    "pending_notifications": [],
-    "update_pin_message_id": 19407,
-    "update_pin_expires_at": 1798401121.551153
+    "pending_notifications": []
   },
   "8615737858": {
     "chat_id": 8615737858,
@@ -67,9 +65,7 @@
     "sort_by": "price",
     "last_signature": "price|76220009:0.990|95100029:0.995|95350002:0.995|95290001:0.995|91700003:0.997|R:977",
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19409,
-    "update_pin_expires_at": 1798401123.0316439
+    "mode_fouine": false
   },
   "6560194691": {
     "chat_id": 6560194691,
@@ -92,9 +88,7 @@
     "sort_by": "price",
     "last_signature": null,
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19411,
-    "update_pin_expires_at": 1798401123.4433475
+    "mode_fouine": false
   },
   "945467587": {
     "chat_id": 945467587,
@@ -140,9 +134,7 @@
     "sort_by": "price",
     "last_signature": "price|42100018:1.838|42440009:1.838|42000015:1.844|42100020:1.849|42700008:1.869",
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19413,
-    "update_pin_expires_at": 1798401124.0172696
+    "mode_fouine": false
   },
   "1654216330": {
     "chat_id": 1654216330,
@@ -213,9 +205,7 @@
     "sort_by": "price",
     "last_signature": "price|38500007:1.824|38120001:1.828|38120002:1.828|38360006:1.828|38340012:1.828|R:1",
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19415,
-    "update_pin_expires_at": 1798401124.8011217
+    "mode_fouine": false
   },
   "5336428591": {
     "chat_id": 5336428591,
@@ -238,9 +228,7 @@
     "sort_by": "price",
     "last_signature": "price|38170004:1.885|38600003:1.890|38120001:1.891|38120002:1.891|38180001:1.894|R:3",
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19417,
-    "update_pin_expires_at": 1798401125.2000978
+    "mode_fouine": false
   },
   "7272524344": {
     "chat_id": 7272524344,
@@ -263,9 +251,7 @@
     "sort_by": "price",
     "last_signature": null,
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19419,
-    "update_pin_expires_at": 1798401125.5738583
+    "mode_fouine": false
   },
   "7154715857": {
     "chat_id": 7154715857,
@@ -311,9 +297,7 @@
     "sort_by": "price",
     "last_signature": "price|38360001:0.835|38180001:0.839|38400006:0.839|38430004:0.839|38380003:0.839|R:69",
     "sort_mode": "price",
-    "mode_fouine": true,
-    "update_pin_message_id": 19421,
-    "update_pin_expires_at": 1798401126.2892344
+    "mode_fouine": true
   },
   "8217106809": {
     "chat_id": 8217106809,
@@ -358,9 +342,7 @@
     "quiet_start": "22:00",
     "quiet_end": "08:00",
     "quiet_timezone": "Europe/Paris",
-    "pending_notifications": [],
-    "update_pin_message_id": 19423,
-    "update_pin_expires_at": 1798401126.892752
+    "pending_notifications": []
   },
   "1301550393": {
     "chat_id": 1301550393,
@@ -383,9 +365,7 @@
     "sort_by": "price",
     "last_signature": "price|38360006:1.828|38120001:1.828|38120002:1.828|38340012:1.828|38220001:1.829|R:2",
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19425,
-    "update_pin_expires_at": 1798401127.319026
+    "mode_fouine": false
   },
   "8538132486": {
     "chat_id": 8538132486,
@@ -408,9 +388,7 @@
     "sort_by": "price",
     "last_signature": null,
     "sort_mode": "price",
-    "mode_fouine": false,
-    "update_pin_message_id": 19427,
-    "update_pin_expires_at": 1798401127.651057
+    "mode_fouine": false
   },
   "8390843997": {
     "chat_id": 8390843997,
@@ -455,9 +433,7 @@
     "quiet_start": "22:00",
     "quiet_end": "08:00",
     "quiet_timezone": "Europe/Paris",
-    "pending_notifications": [],
-    "update_pin_message_id": 19429,
-    "update_pin_expires_at": 1798401128.0232315
+    "pending_notifications": []
   },
   "2016098143": {
     "chat_id": 2016098143,
@@ -490,8 +466,6 @@
     "quiet_start": "22:00",
     "quiet_end": "08:00",
     "quiet_timezone": "Europe/Paris",
-    "pending_notifications": [],
-    "update_pin_message_id": 19431,
-    "update_pin_expires_at": 1798401128.4578936
+    "pending_notifications": []
   }
 }
